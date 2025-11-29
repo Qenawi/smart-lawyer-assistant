@@ -1,0 +1,14 @@
+# MrLawyer v1.0 - Python Dependencies
+# Egyptian Law AI Assistant
+
+# Core Dependencies
+numpy>=1.24.0
+
+# Optional: For PDF extraction (used in build script)
+pypdf>=3.0.0
+
+# Note: Ollama must be installed separately
+# Install from: https://ollama.ai
+# Required models:
+#   - ollama pull qwen3:14b
+#   - ollama pull nomic-embed-text

@@ -1,0 +1,217 @@
+# MrLawyer v1.0 - Git Ignore File
+
+# =====================================================
+# Environment & Configuration
+# =====================================================
+.env
+*.env
+!.env.example
+
+# =====================================================
+# Database Files (Large - Regenerate with build script)
+# =====================================================
+*.db
+*.sqlite
+*.sqlite3
+egyptlaw.db
+egyptlaw_rag_mcp/db/*.db
+
+# =====================================================
+# Generated/Extracted Files
+# =====================================================
+egypt_law.txt
+build_log.txt
+*.txt
+!requirements.txt
+
+# =====================================================
+# Python
+# =====================================================
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual environments
+venv/
+ENV/
+env/
+.venv
+
+# PyInstaller
+*.manifest
+*.spec
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+.pytest_cache/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# pyenv
+.python-version
+
+# Environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# =====================================================
+# IDEs & Editors
+# =====================================================
+# VS Code
+.vscode/
+*.code-workspace
+
+# PyCharm
+.idea/
+*.iml
+*.iws
+
+# Sublime Text
+*.sublime-project
+*.sublime-workspace
+
+# Vim
+*.swp
+*.swo
+*~
+.*.sw[a-z]
+
+# Emacs
+*~
+\#*\#
+.\#*
+
+# =====================================================
+# Operating System
+# =====================================================
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Linux
+*~
+.directory
+.Trash-*
+
+# =====================================================
+# Logs & Temp Files
+# =====================================================
+*.log
+logs/
+*.tmp
+*.temp
+*.bak
+*.backup
+
+# =====================================================
+# Project-Specific
+# =====================================================
+# MCP Server logs
+egyptlaw_rag_mcp/logs/*.log
+
+# Temporary PDFs (keep original egypt_law.pdf)
+temp_*.pdf
+download_*.pdf
+
+# Backup files
+backup/
+backups/
+*.bak
+
+# Test outputs
+test_output/
+output/
+
+# =====================================================
+# Security & Sensitive Data
+# =====================================================
+# API Keys & Secrets
+secrets.txt
+credentials.json
+*.pem
+*.key
+
+# =====================================================
+# Build & Compilation
+# =====================================================
+*.o
+*.a
+*.exe
+*.out
+
+# =====================================================
+# Documentation Build
+# =====================================================
+docs/_build/
+site/
+
+# =====================================================
+# Node.js (if using any JS tooling)
+# =====================================================
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# =====================================================
+# Keep These Files
+# =====================================================
+# Keep example files
+!.env.example
+
+# Keep documentation
+!README.md
+!INSTALL.md
+!LICENSE
+
+# Keep build scripts
+!build_egypt_law_rag.sh
+
+# Keep main source PDFs
+!egypt_law.pdf
